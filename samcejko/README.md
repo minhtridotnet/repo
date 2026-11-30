@@ -10,7 +10,7 @@ This is a partially archived Samcejko's repository. Because of the drama happene
 
 **28/42** tweaks archived (30/42 if ipa files are counted)
 
-**33** total .deb files with varying versions
+**37** total .deb files with varying versions
 
 **6** total .ipa files with varying versions
 
