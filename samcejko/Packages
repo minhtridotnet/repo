@@ -711,8 +711,8 @@ Architecture: iphoneos-arm
 Version: 0.1.2
 Installed-Size: 17844
 Homepage: https://github.com/samcejko/whatsapp-ios6
-Depiction: https://minhtridotnet.github.io/depictions/com.samcejko.wazzup/
-Icon: https://minhtridotnet.github.io/icons/com.samcejko.wazzup-rounded-dd6c487a30.png
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.wazzup/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.wazzup-rounded-dd6c487a30.png
 Filename: debs/com.samcejko.wazzup_0.1.2_iphoneos-arm.deb
 Size: 5157322
 MD5sum: 4123ee65e46ba4b07cd62e5fa43f88f3
