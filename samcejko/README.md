@@ -8,18 +8,22 @@ This is a partially archived Samcejko's repository. Because of the drama happene
 
 ## Current Archive Status
 
-**25/42** tweaks archived
+**28/42** tweaks archived (30/42 if ipa files are counted)
 
 **33** total .deb files with varying versions
 
+**6** total .ipa files with varying versions
+
 All tweaks currently available are iphoneos-arm only. No iphoneos-arm64 tweaks are available for now (also all Sileo depictions are lost).
+
+### Debs
 
 Added in 26/11/2026
 - Artlight 0.1.0 (not the latest ver, which is 0.1.2)
 - TV Remote 1.2.1
 - Surfari 1.2.0, 1.2.2
 - Chirpie 0.1.0
-- City VOD 0.1.4 (not the latest ver, which is 0.1.8)
+- City VOD 0.1.4 (latest ver 0.1.8 available)
 - MC6 0.0.4 (not the latest ver, which is 0.0.9)
 - Muzika 0.1.4
 - NASA 3.12-1 (unusable because of the server shutdown)
@@ -44,12 +48,33 @@ Added in 27/11/2026
 - RealNews 1.0.13
 - Wasp 1.0.1
 
+Added in 30/11/2026
+- City VOD 0.1.8
+- LingoLearn 1.2.1
+- Mangie 1.2.1
+- Sixify 0.3.8
+
+You can get the .deb files directly [here](https://github.com/minhtridotnet/repo/tree/main/samcejko/debs)
+
+### IPAs
+
+Added in 30/11/2026 (All of these are from official Samcejko channel)
+
+- Kicker 0.2.1
+- Muzika 0.1.2
+- Surfari 1.2.0, 1.2.1
+- Twitcher 0.2.1
+- Wikie 1.0.6
+
+You can get the .ipa files directly [here](https://github.com/minhtridotnet/repo/tree/main/samcejko/ipas)
+
 ## Thanks to
 - Byarpet Repo (From https://repo.byarpet.my.id/ for Artlight, Chirpie, City VOD, Gramify, MC6, Muzika, NASA, Reddie, Revine, Shazamer, ShutterCalc, Surfari, TikTak, TikTak+, TimeTable, Tubie, TV Remote, Twitcher, Vidbox)
 - elibect franco607 (From Internet Archive for Artlight, Surfari, City VOD, MC6, NASA 2013, Revine, Shazamer, Gramify, ShutterCalc, Wazzup)
 - No_Glass_387 (From Reddit for AI Chat, Muzika, PCAPiOS, TikTak+)
 - minhtridotnet (From myself for Tubie)
 - Xalk07 (From GitHub for Artlight, MicRemote, PCAPiOS, RealNews, Wasp)
+- anon-username-HGR123 (From Reddit for City VOD, LingoLearn, Mangie, Sixify)
 
 ## How can you contribute to the archive
 

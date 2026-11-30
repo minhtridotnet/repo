@@ -625,3 +625,77 @@ Size: 493438
 MD5sum: 307f40511e742d88e337f280d7c03447
 SHA1: e84fa5a31ecc18230467d36f2989b4b2d853fab9
 SHA256: 7c1ba3da0c94207e1f2fd1681040d23eb4ef64ba8fb0ddb55de700a07516fe44
+
+Package: com.samcejko.cityvod
+Name: City VOD
+Description: Unofficial South Park Studios client for iOS 6 (universal): episodes, clips and subtitles
+Maintainer: samcejko
+Author: samcejko
+Section: Multimedia
+Depends: firmware (>= 6.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 0.1.8
+Installed-Size: 1704
+Homepage: https://github.com/samcejko/southpark-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.cityvod/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.cityvod-rounded-111bc9a853.png
+Filename: debs/com.samcejko.cityvod_0.1.8_iphoneos-arm.deb
+Size: 1000754
+MD5sum: af3631d0bb6f85befe9e291e4c927164
+SHA1: 1f99cf1678a58b844a7a33fed503c816ce2ef548
+SHA256: 121c4c4e9004320ce6fee75de0f5c19d1e4f6c4d5f8f2de637f25107b220ecf9
+
+Package: com.samcejko.duolearn
+Name: LingoLearn
+Version: 1.2.1
+Architecture: iphoneos-arm
+Description: Interactive language learning and vocabulary trainer for iOS 5-10 with live language curriculum, multiple choice quizzes, word ordering, flashcards, TTS pronunciation, streak counter, XP, and crowns.
+Maintainer: samcejko
+Author: samcejko
+Section: Education
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.duolearn/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.duolearn.png
+Filename: debs/com.samcejko.duolearn_1.2.1_iphoneos-arm.deb
+Size: 723180
+MD5sum: 5465a644da3b0d940f830b7241c939b4
+SHA1: 07c7a792290a64a8d1a48279448e12fbeef8c5a0
+SHA256: e7a65f8be657c8b6ad883ceec175fc73001c156ac573a9acff771c55bb1d06eb
+
+Package: com.samcejko.mangabox
+Name: Mangie
+Version: 1.2.1
+Architecture: iphoneos-arm
+Description: Manga and comic reader for iOS 5-10. Browse popular manga series, read chapters page-by-page with pinch-to-zoom and gesture navigation, and search online catalogs.
+Maintainer: samcejko
+Author: samcejko
+Section: Multimedia
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.mangabox/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.mangabox.png
+Filename: debs/com.samcejko.mangabox_1.2.1_iphoneos-arm.deb
+Size: 632998
+MD5sum: b3a5f6c08ebd115cc5a5fb1b19071340
+SHA1: 0ee524cb7b3acb96c4211cfd975de6219381c8b9
+SHA256: 318cf79b874402a43fe742600a452a87c011cf5080b0c96bac3ddcca34c1ba86
+
+Package: com.samcejko.sixify
+Name: Sixify
+Description: Unofficial Spotify client for iOS 5-10 (universal), in English and Czech: Home, search, your library and playlists, albums, artists, podcasts, synced lyrics, classic iOS 6 player design option, an editable queue kept between launches, shuffle and repeat, crossfade, a sleep timer, a data saver, song radio, gapless playback in up to 320 kbit/s, the lock screen controls. Log in from the Spotify app on your phone. Needs Spotify Premium.
+Maintainer: samcejko
+Author: samcejko
+Section: Multimedia
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Replaces: com.samcejko.spot6
+Provides: com.samcejko.spot6
+Architecture: iphoneos-arm
+Version: 0.3.8
+Installed-Size: 1940
+Homepage: https://github.com/samcejko/spotify-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.sixify/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.sixify-rounded-e295d76502.png
+Filename: debs/com.samcejko.sixify_0.3.8_iphoneos-arm.deb
+Size: 1172470
+MD5sum: a8d102af2649640c8098090e69486e9c
+SHA1: 5f26fc905979d1063d1b423b6af480bdae5095db
+SHA256: c425b03d68e3538d33075d800daf2f8c819116027ae3440ca5428241693cf64c
