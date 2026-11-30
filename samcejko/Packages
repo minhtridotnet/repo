@@ -699,3 +699,22 @@ Size: 1172470
 MD5sum: a8d102af2649640c8098090e69486e9c
 SHA1: 5f26fc905979d1063d1b423b6af480bdae5095db
 SHA256: c425b03d68e3538d33075d800daf2f8c819116027ae3440ca5428241693cf64c
+
+Package: com.samcejko.wazzup
+Name: Wazzup (W.I.P)
+Description: Unofficial WhatsApp linked-device client for iOS 6 [W.I.P]: 1:1 voice and video calls, text and group chats, as a linked device like WhatsApp Web
+Maintainer: samcejko
+Author: samcejko
+Section: Social
+Depends: firmware (>= 6.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 0.1.2
+Installed-Size: 17844
+Homepage: https://github.com/samcejko/whatsapp-ios6
+Depiction: https://minhtridotnet.github.io/depictions/com.samcejko.wazzup/
+Icon: https://minhtridotnet.github.io/icons/com.samcejko.wazzup-rounded-dd6c487a30.png
+Filename: debs/com.samcejko.wazzup_0.1.2_iphoneos-arm.deb
+Size: 5157322
+MD5sum: 4123ee65e46ba4b07cd62e5fa43f88f3
+SHA1: bd0c73086f9e85c7e50d5bf0f7c62ccf017060f1
+SHA256: 5876c782080e039fef371c66c4583c5cfa3dbba90d0cd4c7cb89ef40b86a9502

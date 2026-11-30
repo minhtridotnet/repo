@@ -10,7 +10,7 @@ This is a partially archived Samcejko's repository. Because of the drama happene
 
 **28/42** tweaks archived (30/42 if ipa files are counted)
 
-**37** total .deb files with varying versions
+**38** total .deb files with varying versions
 
 **6** total .ipa files with varying versions
 
@@ -18,7 +18,7 @@ All tweaks currently available are iphoneos-arm only. No iphoneos-arm64 tweaks a
 
 ### Debs
 
-Added in 26/11/2026
+#### Added in 26/11/2026
 - Artlight 0.1.0 (not the latest ver, which is 0.1.2)
 - TV Remote 1.2.1
 - Surfari 1.2.0, 1.2.2
@@ -38,9 +38,9 @@ Added in 26/11/2026
 - Tubie 0.4.3, 0.5.7
 - Twitcher 0.2.3
 - Vidbox 0.1.6
-- Wazzup 0.1.1 (not the latest ver, which is 0.1.2)
+- Wazzup 0.1.1 (latest ver 0.1.2 available)
 
-Added in 27/11/2026
+#### Added in 27/11/2026
 - AI Chat 0.4.2
 - PCAPiOS 1.0.1, 1.0.7
 - TikTak+ 0.5.1
@@ -48,17 +48,20 @@ Added in 27/11/2026
 - RealNews 1.0.13
 - Wasp 1.0.1
 
-Added in 30/11/2026
+#### Added in 30/11/2026
 - City VOD 0.1.8
 - LingoLearn 1.2.1
 - Mangie 1.2.1
 - Sixify 0.3.8
 
+#### Added in 01/12/2026
+- Wazzup 0.1.2
+
 You can get the .deb files directly [here](https://github.com/minhtridotnet/repo/tree/main/samcejko/debs)
 
 ### IPAs
 
-Added in 30/11/2026 (All of these are from official Samcejko channel)
+#### Added in 30/11/2026 (All of these are from official Samcejko channel)
 
 - Kicker 0.2.1
 - Muzika 0.1.2
@@ -75,6 +78,7 @@ You can get the .ipa files directly [here](https://github.com/minhtridotnet/repo
 - minhtridotnet (From myself for Tubie)
 - Xalk07 (From GitHub for Artlight, MicRemote, PCAPiOS, RealNews, Wasp)
 - anon-username-HGR123 (From Reddit for City VOD, LingoLearn, Mangie, Sixify)
+- SatinFoil (From Reddit for Wazzup)
 
 ## How can you contribute to the archive
 
