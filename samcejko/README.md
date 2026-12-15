@@ -123,4 +123,5 @@ If you have existing Samcejko tweaks installed on your device, install Redeb fro
 - NASA app doesn't work anymore, because it relies on Samcejko's backend that has been shut down.
 - Gramify app is known to fail on login (I haven't tested on myself). If this happens, try some other forks of it (I'll find it and link it here soon).
 - SoundWave doesn't work anymore, likely because of API changes in SoundCloud.
+- Installing Kodium requires kodium-python, which is not archived. Because of that, Kodium cannot be installed for now.
 - Surfari 1.2.3, that was from Astro15's archive repo, has unusually smaller file size than 1.2.0 and 1.2.2, and installing it returned `new pre-installation` error, so it was removed from my archive. 
