@@ -23,7 +23,7 @@ Almost all tweaks currently available are iphoneos-arm only. Only 2 `iphoneos-ar
 #### Added in 26/11/2026
 - Artlight 0.1.0 (latest ver 0.1.2 available)
 - TV Remote 1.2.1
-- Surfari 1.2.0, 1.2.2 (latest ver 1.2.3 available)
+- Surfari 1.2.0, 1.2.2 (not the latest ver, which is 1.2.3)
 - Chirpie 0.1.0
 - City VOD 0.1.4 (latest ver 0.1.8 available)
 - MC6 0.0.4 (not the latest ver, which is 0.0.9)
@@ -73,7 +73,6 @@ Almost all tweaks currently available are iphoneos-arm only. Only 2 `iphoneos-ar
 - Lynxie 1.0.0
 - Respring 1.0.1
 - MeshNet 0.1.1
-- Surfari 1.2.3
 - Torrenter 0.1.1
 - Wikie 1.0.9
 
@@ -123,3 +122,5 @@ If you have existing Samcejko tweaks installed on your device, install Redeb fro
 - MC6 (kostka) has version 0.0.9 available in Astro15's archive repo. However it wasn't included because the tweak size is too small compared to original. So only 0.0.4 for now.
 - NASA app doesn't work anymore, because it relies on Samcejko's backend that has been shut down.
 - Gramify app is known to fail on login (I haven't tested on myself). If this happens, try some other forks of it (I'll find it and link it here soon).
+- SoundWave doesn't work anymore, likely because of API changes in SoundCloud.
+- Surfari 1.2.3, that was from Astro15's archive repo, has unusually smaller file size than 1.2.0 and 1.2.2, and installing it returned `new pre-installation` error, so it was removed from my archive. 

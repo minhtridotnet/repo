@@ -1023,30 +1023,6 @@ MD5sum: 7a374d7803c7a746aadeb228ebce34b2
 SHA1: 9673b99189951470d0583132c95740892e6b02c3
 SHA256: e74fc2ba41881a45d52b58b6c7c8e39726671b2fb6f84e2a5e969d3f91f349cd
 
-Package: com.samcejko.browser
-Name: Surfari
-Description: A modern-web browser for jailbroken iOS 6
- Surfari opens today's websites on iOS 6 devices. It brings its own TLS 1.3
- and 1.2 connections with current root certificates, rewrites modern CSS and
- JavaScript for the iOS 6 engine, and adds ad blocking, a reader view, saved
- passwords and private browsing. Made for iOS 6.x on armv7 devices (tested on
- an iPad 2 with iOS 6.1.2). The page engine is iOS 6's own WebKit, which gets
- no security updates: read the security notice in the README.
-Maintainer: samcejko
-Author: samcejko
-Section: Networking
-Depends: firmware (>= 6.0), firmware (<< 7.0)
-Architecture: iphoneos-arm
-Version: 1.2.3
-Installed-Size: 5280
-Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.browser/
-Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.browser.png
-Filename: debs/com.samcejko.browser_1.2.3_iphoneos-arm.deb
-Size: 1718718
-MD5sum: 5a684321a939f6444e974576ec1361cc
-SHA1: b301d39d3afcd87b0e373415b2ec4e09373d1617
-SHA256: 22e96d7d597f437c6048eff6dbd0c5e528298de899866f15e5be457d7068f7cf
-
 Package: com.samcejko.tikieplus
 Name: TikTak+
 Description: Direct TikTok viewer with Explore, public profiles, video and photo playback, comments, saved posts and verified local session import. No helper server required; some TikTok account/search endpoints may be unavailable.
