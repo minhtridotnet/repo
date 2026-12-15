@@ -93,7 +93,7 @@ Section: Social
 Depends: firmware (>= 5.0), firmware (<< 11.0)
 Architecture: iphoneos-arm
 Version: 0.3.8
-Homepage: https://github.com/samcejko/instagram-ios6
+Homepage: https://github.com/minhtridotnet/instagram-ios6
 Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.shutter/
 Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.shutter-rounded-abc13c3ff2.png
 Filename: debs/com.samcejko.shutter_0.3.8_iphoneos-arm.deb
@@ -112,7 +112,7 @@ Depends: firmware (>= 5.0), firmware (<< 11.0)
 Architecture: iphoneos-arm
 Version: 0.3.21
 Installed-Size: 3160
-Homepage: https://github.com/samcejko/instagram-ios6
+Homepage: https://github.com/minhtridotnet/instagram-ios6
 Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.shutter/
 Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.shutter-rounded-abc13c3ff2.png
 Filename: debs/com.samcejko.shutter_0.3.21_iphoneos-arm.deb
@@ -262,7 +262,7 @@ Depends: firmware (>= 6.0), firmware (<< 7.0)
 Architecture: iphoneos-arm
 Version: 0.1.0
 Installed-Size: 1752
-Homepage: https://github.com/samcejko/artlight-ios6
+Homepage: https://github.com/minhtridotnet/artlight-ios6
 Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.artlight/
 Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.artlight-rounded-97a1fc1234.png
 Filename: debs/com.samcejko.artlight_0.1.0_iphoneos-arm.deb
@@ -718,3 +718,350 @@ Size: 5157322
 MD5sum: 4123ee65e46ba4b07cd62e5fa43f88f3
 SHA1: bd0c73086f9e85c7e50d5bf0f7c62ccf017060f1
 SHA256: 5876c782080e039fef371c66c4583c5cfa3dbba90d0cd4c7cb89ef40b86a9502
+
+Package: com.samcejko.artlight
+Name: Artlight
+Description: Game streaming from your own PC for iOS 6 (universal): plays games from Sunshine and Apollo hosts (the protocol of Moonlight and Artemis), PIN and one-time-PIN pairing, app list with box art, hardware H.264 decoding, touch gamepad, mouse and keyboard
+Maintainer: samcejko
+Author: samcejko
+Section: Games
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 0.1.2
+Installed-Size: 1972
+Homepage: https://github.com/minhtridotnet/artlight-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.artlight/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.artlight-rounded-97a1fc1234.png
+Filename: debs/com.samcejko.artlight_0.1.2_iphoneos-arm.deb
+Size: 1170644
+MD5sum: 3786dc562daa1ed4d675a6fe5a97c270
+SHA1: f252fdd64b8ba2523d9f5b7b02bdfd73a30a2069
+SHA256: 48f0203b7f8c9e8685f8d94bb42cb873a7ea5893b7fa4cb111f17ec0f4ff6a31
+
+Package: com.samcejko.artlight
+Name: Artlight
+Description: Game streaming from your own PC for iOS 6 (universal): plays games from Sunshine and Apollo hosts (the protocol of Moonlight and Artemis), PIN and one-time-PIN pairing, app list with box art, hardware H.264 decoding, touch gamepad, mouse and keyboard
+Maintainer: samcejko
+Author: samcejko
+Section: Games
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.1.0
+Installed-Size: 1744
+Homepage: https://github.com/minhtridotnet/artlight-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.artlight/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.artlight-rounded-97a1fc1234.png
+Filename: debs/com.samcejko.artlight_0.1.0_iphoneos-arm64.deb
+Size: 759178
+MD5sum: 18ffa018bf54b3b6f0f3222e5fa64fb6
+SHA1: 550c13557a198bf0468e322627032c40659ec955
+SHA256: b46eef0da00847f09263366d7428e0f5e731eef97b6933eed900cb7ce1c46a68
+
+Package: com.samcejko.authenticator
+Name: Authenticator
+Description: Fully offline Two-Factor Authenticator (TOTP/HOTP) for iOS 5-10 with Google Authenticator import/export, clock drift adjustment, iTunes File Sharing, and authentic iOS 6 skeuomorphic design (CZ+EN).
+Maintainer: samcejko
+Author: samcejko
+Section: Utilities
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 1.0.1
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.authenticator/
+Filename: debs/com.samcejko.authenticator_1.0.1_iphoneos-arm.deb
+Size: 452108
+MD5sum: e612fb42c5068dbf5ce77db092351977
+SHA1: bc4946c305af4743618a0855efd8f8d1cd623bf9
+SHA256: c8a1ec7ccfee9caca5d0cbb4c67703c3eb9513533dd9934c2a1a45ed428ff61d
+
+Package: com.samcejko.backcap
+Name: Backcap
+Description: Automatically closes old background apps when you open more than N apps (0-6) and closes unused background apps when you lock the device, while keeping music and active apps running.
+Maintainer: samcejko
+Author: samcejko
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 6.0), firmware (<< 7.0)
+Architecture: iphoneos-arm
+Version: 0.1.0
+Installed-Size: 140
+Homepage: https://github.com/samcejko/backcap-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.backcap/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.backcap-rounded-1dc052d184.png
+Filename: debs/com.samcejko.backcap_0.1.0_iphoneos-arm.deb
+Size: 29288
+MD5sum: f0e3f588171183827106557efe803a58
+SHA1: 21ff442035b2b7707d7b3749b384bd973923a38c
+SHA256: 4e4ba476f88ba6ffa0250075d4f425d9fa1c64e0fb35f3e5c11e6fdd5bb6e0a4
+
+Package: com.samcejko.cloudwave
+Name: CloudWave
+Version: 1.2.1
+Architecture: iphoneos-arm
+Description: Cloud audio player and music streamer for iOS 5-10. Stream trending music and electronic tracks, search artists, view album artwork, and listen in the background with lock screen media controls.
+Maintainer: samcejko
+Author: samcejko
+Section: Multimedia
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.cloudwave/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.cloudwave.png
+Filename: debs/com.samcejko.cloudwave_1.2.1_iphoneos-arm.deb
+Size: 621862
+MD5sum: 995c5bf9be2b9c58780c6c68c2148199
+SHA1: c22a4516a0ea5283c3cdd2d98fab55d738391bb9
+SHA256: e69b016142df34baca3e48dc0287b5f40e6bb1309e0a9d3f0263d9a3f7ce62e0
+
+Package: com.samcejko.craftguide
+Name: BlockGuide
+Version: 1.2.1
+Architecture: iphoneos-arm
+Description: Complete offline Sandbox Block Crafting & Survival Guide for iOS 5-10. Features interactive 3x3 crafting grid visualizer, mobs guide, block/item database, smelting & brewing tree, and fast search.
+Maintainer: samcejko
+Author: samcejko
+Section: Utilities
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.craftguide/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.craftguide.png
+Filename: debs/com.samcejko.craftguide_1.2.1_iphoneos-arm.deb
+Size: 521480
+MD5sum: c426d55f843c03a8344acc0c5d5a881e
+SHA1: a18abaa656508bfa2fa8e50afba440e0d0a098c8
+SHA256: c891b49e23a46dc1b76228f766be3c4feec7ed0f98e87c9ac95be5067d518138
+
+Package: com.samcejko.gfn6
+Name: GFN6
+Description: Unofficial GeForce NOW cloud gaming client for iOS 5-10 (universal): game library, session queue, WebRTC stream with hardware H.264 decoding, touch gamepad
+Maintainer: samcejko
+Author: samcejko
+Section: Games
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 0.2.5
+Installed-Size: 1764
+Homepage: https://github.com/samcejko/gfn-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.gfn6/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.gfn6-rounded-927e588d42.png
+Filename: debs/com.samcejko.gfn6_0.2.5_iphoneos-arm.deb
+Size: 939806
+MD5sum: 42d242c16a939cc82f14530732d5b3da
+SHA1: 7403decaa00f25df215ea462b1f6159c45afede3
+SHA256: cfc62106346a45335d9a904da70c45e774acde8b66f09f6a8d086002f83df4e6
+
+Package: com.samcejko.kicker
+Name: Kicker
+Description: Unofficial Kick client for iOS 6 (universal): live streams, past broadcasts, clips and chat
+Maintainer: samcejko
+Author: samcejko
+Section: Multimedia
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 0.2.4
+Installed-Size: 1912
+Homepage: https://github.com/samcejko/kick-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.kicker/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.kicker-rounded-fedcb96dcb.png
+Filename: debs/com.samcejko.kicker_0.2.4_iphoneos-arm.deb
+Size: 1033418
+MD5sum: 442e3071694abf706604447c38c46cd1
+SHA1: f752997796029636a56252b96ff84724b63d2bac
+SHA256: 380600968fa0daf36a9fb7b052ebe31973b301bd02a3e8d2c285f73f35967f30
+
+Package: com.samcejko.kodium
+Name: Kodium
+Version: 0.1.0-4
+Architecture: iphoneos-arm
+Description: A code editor for jailbroken iOS 6: the VS Code workbench
+ Kodium puts the workbench of the open-source VS Code, assembled through
+ monaco-vscode-api, on iOS 6 devices: files, editor tabs, syntax
+ highlighting, search, the command palette, settings and keybindings. It runs
+ on the device itself, on the engine of the Surfari browser: its own TLS 1.2
+ connections, and modern CSS and JavaScript rewritten for the iOS 6 WebKit.
+ Made for iOS 6.x on armv7 devices such as the iPad 2. An early version.
+Maintainer: samcejko
+Author: samcejko
+Section: Productivity
+Depends: firmware (>= 6.0), firmware (<< 7.0), com.samcejko.kodium-shell, com.samcejko.kodium-python | com.fsrgteam.python3 | firmware (<< 6.1)
+Installed-Size: 24128
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.kodium/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.kodium-rounded-7b68d9e5c2.png
+Filename: debs/com.samcejko.kodium_0.1.0-4_iphoneos-arm.deb
+Size: 4868454
+MD5sum: fff02a3e750ee09f1579fa8a1b076ffe
+SHA1: 32bd200f5d8a6b92ab3cf0fc11a033a9255aa0fe
+SHA256: 1c947d4b89bb28e6676b8c36fcd892470a7c152360229e8a5d38302bd7ea6fbf
+
+Package: com.samcejko.kodium-shell
+Name: Kodium Shell
+Description: Shells for Kodium's terminal
+ iOS does not let an app of the App Store kind start processes, Kodium
+ neither: this package's small daemon, started by launchd for each
+ connection on 127.0.0.1:47070 only, runs a login shell (bash) on a pseudo
+ terminal as the user mobile for Kodium's terminal panel. It answers only
+ Kodium: a connection has to name the token Kodium keeps in its container.
+Maintainer: samcejko
+Author: samcejko
+Section: Terminal_Support
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Architecture: iphoneos-arm
+Version: 0.1.1
+Installed-Size: 76
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.kodium-shell/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.kodium-shell-rounded-7b68d9e5c2.png
+Filename: debs/com.samcejko.kodium-shell_0.1.1_iphoneos-arm-rfc7a558ad669bec5ac97a47489382abca881977ace2d3ee10d0a159bdd80b4fb.deb
+Size: 4960
+MD5sum: 6caf2479a9b3409797ca4fe86ceea2a6
+SHA1: 691b53af5c479ea7a43d5108cd3ce73572e649fb
+SHA256: fc7a558ad669bec5ac97a47489382abca881977ace2d3ee10d0a159bdd80b4fb
+
+Package: com.samcejko.lynxie
+Name: Lynxie
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Ultra-fast, GSM-friendly, Zero-JS text-first web browser for iOS 5-10 with native TLS 1.2/1.3, Lynx-style link list, reader extraction, image tap-to-load, offline saving, live data meter, and authentic iOS 6 design (EN+CZ).
+Maintainer: samcejko
+Author: samcejko
+Section: Networking
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Homepage: https://github.com/samcejko/lynxie-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.lynxie/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.lynxie.png
+Filename: debs/com.samcejko.lynxie_1.0.0_iphoneos-arm.deb
+Size: 897400
+MD5sum: 499699616f7391b4d0a4ce87a68a9c8a
+SHA1: 5dde2bce116ad5862d2e8c04f2d28205bdaff118
+SHA256: 29e3391d530f1f6cc4ec02a447bb790e7439be3e91697ed34b599b6d30ebf591
+
+Package: com.samcejko.respring
+Name: Respring
+Depends: firmware (>= 5.0)
+Description: Simple, instantaneous Respring app and CLI utility for iPad and iPhone.
+Maintainer: samcejko
+Author: samcejko
+Section: Utilities
+Tag: role::cydia, purpose::utility
+Architecture: iphoneos-arm
+Version: 1.0.1
+Installed-Size: 300
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.respring/
+Filename: debs/com.samcejko.respring_1.0.1_iphoneos-arm.deb
+Size: 279146
+MD5sum: 044b8d6361799283341ee8c797bb66f4
+SHA1: b885d2f5a40e34cd12975662eda2548458492f06
+SHA256: ce3ce46a88def25891e9a7004c988214e63a87c6d5e6d40985d309ddd1b2e8d3
+
+Package: com.samcejko.tailscale
+Name: MeshNet
+Version: 0.1.1
+Architecture: iphoneos-arm
+Description: Classic iOS 6 Mesh VPN & WireGuard client: monitor mesh nodes, ping, diagnostics, exit nodes, DERP benchmark and WireGuard profiles.
+Maintainer: samcejko
+Author: samcejko
+Section: Networking
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.tailscale/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.tailscale.png
+Filename: debs/com.samcejko.tailscale_0.1.1_iphoneos-arm.deb
+Size: 662930
+MD5sum: 6328491c3d65676302e04cf2a491c85b
+SHA1: cbb8fa60eecfdb92223331cdc32d0d36697f0d1e
+SHA256: dd814d59361f497386e9aae19f1f6bd18ac0d5b0c8156f0a4215bb81b19dc182
+
+Package: com.samcejko.torrenter
+Name: Torrenter
+Description: LibreTorrent-style BitTorrent client for classic iOS: magnets, selective files, sequential download, background transfers, Web UI.
+Maintainer: samcejko
+Author: samcejko
+Section: Networking
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 0.1.1
+Installed-Size: 1248
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.torrenter/
+Filename: debs/com.samcejko.torrenter_0.1.1_iphoneos-arm.deb
+Size: 732308
+MD5sum: 55d5df288e2138d8f0c938d17634f024
+SHA1: dc0080ae691885258a71b89fcb3baf3382ba41e2
+SHA256: a87cb9e2b4b253a4e8746f0c2aa45190751140d2f9f1555c8201f3224288bee3
+
+Package: com.samcejko.wikie
+Name: Wikie
+Description: Offline Wikipedia and ZIM reader for iOS 5-10
+ Wikie brings the world's knowledge to iOS 5-10 devices without an internet
+ connection. Supports both modern and legacy .zim archives (v5/v6) with
+ Zstandard and Deflate decompression, instant title index search,
+ offline UIWebView rendering, iTunes File Sharing, built-in Wi-Fi upload
+ and an online catalog downloader.
+Maintainer: samcejko
+Author: samcejko
+Section: Education
+Depends: firmware (>= 5.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 1.0.9
+Installed-Size: 996
+Homepage: https://github.com/samcejko/wikie-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.wikie/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.wikie-rounded-4632c29ec7.png
+Filename: debs/com.samcejko.wikie_1.0.9_iphoneos-arm.deb
+Size: 571008
+MD5sum: 2696efd4ca31bcd49ebfdd53544ab533
+SHA1: 2cc95ecd1b05a290fac256d4b5922a78d195d83f
+SHA256: 7cc253e0dca2120b1353149b1b0825621b8f4bafeaf12db937369dd87e531ba8
+
+Package: com.samcejko.shutter
+Name: Gramify
+Description: Unofficial photo, video and chat client for iOS 5–10 (universal), in English and Czech: sign in with your account, home feed, stories and highlights, reels, profiles, likes, comments and direct messages with photos and voice messages.
+Maintainer: samcejko
+Author: samcejko
+Section: Social
+Depends: firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 0.3.8
+Homepage: https://github.com/minhtridotnet/instagram-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.shutter/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.shutter-rounded-abc13c3ff2.png
+Filename: debs/com.samcejko.shutter_0.3.8_iphoneos-arm64.deb
+Size: 1160844
+MD5sum: 7a374d7803c7a746aadeb228ebce34b2
+SHA1: 9673b99189951470d0583132c95740892e6b02c3
+SHA256: e74fc2ba41881a45d52b58b6c7c8e39726671b2fb6f84e2a5e969d3f91f349cd
+
+Package: com.samcejko.browser
+Name: Surfari
+Description: A modern-web browser for jailbroken iOS 6
+ Surfari opens today's websites on iOS 6 devices. It brings its own TLS 1.3
+ and 1.2 connections with current root certificates, rewrites modern CSS and
+ JavaScript for the iOS 6 engine, and adds ad blocking, a reader view, saved
+ passwords and private browsing. Made for iOS 6.x on armv7 devices (tested on
+ an iPad 2 with iOS 6.1.2). The page engine is iOS 6's own WebKit, which gets
+ no security updates: read the security notice in the README.
+Maintainer: samcejko
+Author: samcejko
+Section: Networking
+Depends: firmware (>= 6.0), firmware (<< 7.0)
+Architecture: iphoneos-arm
+Version: 1.2.3
+Installed-Size: 5280
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.browser/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.browser.png
+Filename: debs/com.samcejko.browser_1.2.3_iphoneos-arm.deb
+Size: 1718718
+MD5sum: 5a684321a939f6444e974576ec1361cc
+SHA1: b301d39d3afcd87b0e373415b2ec4e09373d1617
+SHA256: 22e96d7d597f437c6048eff6dbd0c5e528298de899866f15e5be457d7068f7cf
+
+Package: com.samcejko.tikieplus
+Name: TikTak+
+Description: Direct TikTok viewer with Explore, public profiles, video and photo playback, comments, saved posts and verified local session import. No helper server required; some TikTok account/search endpoints may be unavailable.
+Maintainer: samcejko
+Author: samcejko
+Section: Multimedia
+Depends: firmware (>= 6.0), firmware (<< 11.0)
+Architecture: iphoneos-arm
+Version: 0.5.8
+Installed-Size: 2180
+Homepage: https://github.com/samcejko/tiktok-plus-ios6
+Depiction: https://minhtridotnet.github.io/repo/samcejko/depictions/com.samcejko.tikieplus/
+Icon: https://minhtridotnet.github.io/repo/samcejko/icons/com.samcejko.tikieplus-rounded-72d125e005.png
+Filename: debs/com.samcejko.tikieplus_0.5.8_iphoneos-arm.deb
+Size: 1107134
+MD5sum: 22f062202e6a122d7a00c38e302f1d18
+SHA1: 8aa301a997c5db79ac5843c025983c789527498d
+SHA256: 8853ed10314dc75b7dad4462a3c44670bbedad2efd708fa79b0a0adfdb074fb2

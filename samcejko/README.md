@@ -8,20 +8,22 @@ This is a partially archived Samcejko's repository. Because of the drama happene
 
 ## Current Archive Status
 
-**28/42** tweaks archived (30/42 if ipa files are counted)
+**41/42** tweaks archived
 
-**38** total .deb files with varying versions
+**57** total .deb files with varying versions
 
 **6** total .ipa files with varying versions
 
-All tweaks currently available are iphoneos-arm only. No iphoneos-arm64 tweaks are available for now (also all Sileo depictions are lost).
+**2** total source codes
+
+Almost all tweaks currently available are iphoneos-arm only. Only 2 `iphoneos-arm64` tweaks are available for now (Artlight and Gramify), and Sileo depictions will come soon.
 
 ### Debs
 
 #### Added in 26/11/2026
-- Artlight 0.1.0 (not the latest ver, which is 0.1.2)
+- Artlight 0.1.0 (latest ver 0.1.2 available)
 - TV Remote 1.2.1
-- Surfari 1.2.0, 1.2.2
+- Surfari 1.2.0, 1.2.2 (latest ver 1.2.3 available)
 - Chirpie 0.1.0
 - City VOD 0.1.4 (latest ver 0.1.8 available)
 - MC6 0.0.4 (not the latest ver, which is 0.0.9)
@@ -33,7 +35,7 @@ All tweaks currently available are iphoneos-arm only. No iphoneos-arm64 tweaks a
 - Gramify 0.3.8, 0.3.21
 - ShutterCalc 1.0.6, 1.0.8
 - TikTak 0.3.1
-- TikTak+ 0.5.7
+- TikTak+ 0.5.7 (latest ver 0.5.8 available)
 - TimeTable 1.2.1
 - Tubie 0.4.3, 0.5.7
 - Twitcher 0.2.3
@@ -57,6 +59,24 @@ All tweaks currently available are iphoneos-arm only. No iphoneos-arm64 tweaks a
 #### Added in 01/12/2026
 - Wazzup 0.1.2
 
+#### Added in 15/12/2026
+- Artlight 1.0.2, 1.0.0 `iphoneos-arm64`
+- Authenticator 1.0.1
+- Backcap 0.1.0
+- CloudWave 1.2.1
+- BlockGuide 1.2.1
+- GFN6 0.2.5
+- Gramify 0.3.8 `iphoneos-arm64`
+- Kicker 0.2.4
+- Kodium 0.1.0-4
+- Kodium Shell 0.1.1
+- Lynxie 1.0.0
+- Respring 1.0.1
+- MeshNet 0.1.1
+- Surfari 1.2.3
+- Torrenter 0.1.1
+- Wikie 1.0.9
+
 You can get the .deb files directly [here](https://github.com/minhtridotnet/repo/tree/main/samcejko/debs)
 
 ### IPAs
@@ -71,6 +91,12 @@ You can get the .deb files directly [here](https://github.com/minhtridotnet/repo
 
 You can get the .ipa files directly [here](https://github.com/minhtridotnet/repo/tree/main/samcejko/ipas)
 
+### Source codes
+
+#### Added in 11/12/2026
+- [Gramify](https://github.com/minhtridotnet/instagram-ios6) (up to 0.3.8)
+- [Artlight](https://github.com/minhtridotnet/artlight-ios6) (up to 0.1.0)
+
 ## Thanks to
 - Byarpet Repo (From https://repo.byarpet.my.id/ for Artlight, Chirpie, City VOD, Gramify, MC6, Muzika, NASA, Reddie, Revine, Shazamer, ShutterCalc, Surfari, TikTak, TikTak+, TimeTable, Tubie, TV Remote, Twitcher, Vidbox)
 - elibect franco607 (From Internet Archive for Artlight, Surfari, City VOD, MC6, NASA 2013, Revine, Shazamer, Gramify, ShutterCalc, Wazzup)
@@ -79,7 +105,21 @@ You can get the .ipa files directly [here](https://github.com/minhtridotnet/repo
 - Xalk07 (From GitHub for Artlight, MicRemote, PCAPiOS, RealNews, Wasp)
 - anon-username-HGR123 (From Reddit for City VOD, LingoLearn, Mangie, Sixify)
 - SatinFoil (From Reddit for Wazzup)
+- Upbeat-Image8771 (From Reddit for the source code of Artlight 0.1.0 and Gramify 0.3.8, plus its `arm64` `.deb` counterparts)
+- Astro15 & Memeguyonyt (From http://www.astro15.uk/samcejko/ for basically almost everything, added in 15/12/2026)
 
 ## How can you contribute to the archive
 
 If you have existing Samcejko tweaks installed on your device, install Redeb from http://repo.legacyios.com/ and Melder from http://repo.k0.tel, go to Terminal in Melder, type redeb, y, and then the number that corresponds with bundle starting with com.samcejko. The .deb file will be in /var/mobile/Documents/Redeb/debs. Unfortunately, the way to get it to the computer is too complicated, so it's too hard to mention here. But if you were able to get it to PC (Via LocalSend or SSH), upload it to sites like http://catbox.moe and send the files link to me (minhtridotnet) on GitHub or via my Reddit account (Any_Orange_7050). Contribution to the files will make the archive more complete!
+
+## Todos
+- Update `.html` depictions to be consistent
+- Add Sileo `.json` depictions
+- Test for tweak installation (whether it throws invalid hash sum errors or not, because the Packages file are mostly written manually by me)
+- Find more source codes and tweaks (any version possible, not only latest)
+
+## Notes
+- Wazzup 0.1.2 has issues related to text strings. Use 0.1.1 instead.
+- MC6 (kostka) has version 0.0.9 available in Astro15's archive repo. However it wasn't included because the tweak size is too small compared to original. So only 0.0.4 for now.
+- NASA app doesn't work anymore, because it relies on Samcejko's backend that has been shut down.
+- Gramify app is known to fail on login (I haven't tested on myself). If this happens, try some other forks of it (I'll find it and link it here soon).
