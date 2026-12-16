@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <id>dev.memeguyonyt.tubereplacerplus</id>
+  <name>TubeReplacer+</name>
+  <version>2.0.674</version>
+  <descriptionlist>
+    <description>TubeReplacer+ builds on Preloading’s TubeReplacer to restore YouTube sign-in and playback. It supports the classic YouTube app and YouTube versions 2.1.0 through 19.x, including HD playback on supported clients.</description>
+    <description>The upstream project targets iOS 5–14. Feature availability varies by YouTube version. Package icon by aidenlovesstuff.</description>
+  </descriptionlist>
+  <details>
+    <detail name="Author">memeguyonyt</detail>
+    <detail name="Maintainer">Preloading &lt;me@preloading.dev&gt;</detail>
+    <detail name="Section">Tweaks</detail>
+    <detail name="Architecture">iphoneos-arm</detail>
+    <detail name="Installed Size">8284 KiB</detail>
+    <detail name="Depends">mobilesubstrate (&gt;= 0.9.5000), preferenceloader, firmware (&gt;= 4.3), firmware (&lt;&lt; 15.0)</detail>
+    <detail name="Conflicts">bag.xml.tuberepair, dev.preloading.tubereplacer</detail>
+    <detail name="Replaces">dev.preloading.tubereplacer</detail>
+    <detail name="Provides">dev.preloading.tubereplacer</detail>
+  </details>
+  <links>
+    <link>
+      <name>TubeReplacer+ source on GitHub</name>
+      <url>https://github.com/memeguyonyt/TubeReplacerPlus</url>
+    </link>
+  </links>
+</package>

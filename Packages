@@ -1,0 +1,88 @@
+Package: dev.memeguyonyt.tubereplacerplus
+Name: TubeReplacer+
+Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Maintainer: Preloading <me@preloading.dev>
+Author: memeguyonyt
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 4.3), firmware (<< 15.0)
+Conflicts: bag.xml.tuberepair, dev.preloading.tubereplacer
+Replaces: dev.preloading.tubereplacer
+Provides: dev.preloading.tubereplacer
+Homepage: https://github.com/memeguyonyt/TubeReplacerPlus
+Icon: https://minhtridotnet.github.io/repo/icons/dev.memeguyonyt.tubereplacerplus.png
+Architecture: iphoneos-arm
+Version: 2.0.505
+Installed-Size: 7480
+Filename: debs/dev.memeguyonyt.tubereplacerplus_2.0.505_iphoneos-arm.deb
+Size: 1879782
+Depiction: https://minhtridotnet.github.io/repo/depictions/?p=dev.memeguyonyt.tubereplacerplus
+MD5sum: e54e5ff665fa2e99534220830a151594
+SHA1: 706c49f37eb98d0ebb9f9ce8aac28221bfaab8e8
+SHA256: d5a879f4ab8c42092f445d89e231d48c5619d1c2b8c85d5b74ecbd056cca2344
+
+Package: dev.memeguyonyt.tubereplacerplus
+Name: TubeReplacer+
+Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Maintainer: Preloading <me@preloading.dev>
+Author: memeguyonyt
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 4.3), firmware (<< 15.0)
+Conflicts: bag.xml.tuberepair, dev.preloading.tubereplacer
+Replaces: dev.preloading.tubereplacer
+Provides: dev.preloading.tubereplacer
+Homepage: https://github.com/memeguyonyt/TubeReplacerPlus
+Icon: https://minhtridotnet.github.io/repo/icons/dev.memeguyonyt.tubereplacerplus.png
+Architecture: iphoneos-arm
+Version: 2.0.557
+Installed-Size: 7696
+Filename: debs/dev.memeguyonyt.tubereplacerplus_2.0.557_iphoneos-arm.deb
+Size: 1958258
+Depiction: https://minhtridotnet.github.io/repo/depictions/?p=dev.memeguyonyt.tubereplacerplus
+MD5sum: 8ce87b23bf766fdf08414a6da250685c
+SHA1: ee3abfaaf90951a0b997e6d3dd5ded7f7594812e
+SHA256: 2f420eb5334a8bfb9689af020633431007a86bcc8899b7a46ff915f81e7285f8
+
+Package: dev.memeguyonyt.tubereplacerplus
+Name: TubeReplacer+
+Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Maintainer: Preloading <me@preloading.dev>
+Author: memeguyonyt
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 4.3), firmware (<< 15.0)
+Conflicts: bag.xml.tuberepair, dev.preloading.tubereplacer
+Replaces: dev.preloading.tubereplacer
+Provides: dev.preloading.tubereplacer
+Homepage: https://github.com/memeguyonyt/TubeReplacerPlus
+Icon: https://minhtridotnet.github.io/repo/icons/dev.memeguyonyt.tubereplacerplus.png
+Architecture: iphoneos-arm
+Version: 2.0.596
+Installed-Size: 7924
+Filename: debs/dev.memeguyonyt.tubereplacerplus_2.0.596_iphoneos-arm.deb
+Size: 2027314
+Depiction: https://minhtridotnet.github.io/repo/depictions/?p=dev.memeguyonyt.tubereplacerplus
+MD5sum: 8d77a0b1c421556edbe23297c577571b
+SHA1: 16e9c43e32784944132ab645b3c7b4eef369725c
+SHA256: beb56ed99ff6b8f04b88c8307be5c5ad5953ebcabbcf850fbcf796cb9d4415ff
+
+Package: dev.memeguyonyt.tubereplacerplus
+Name: TubeReplacer+
+Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Maintainer: Preloading <me@preloading.dev>
+Author: memeguyonyt
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 4.3), firmware (<< 15.0)
+Conflicts: bag.xml.tuberepair, dev.preloading.tubereplacer
+Replaces: dev.preloading.tubereplacer
+Provides: dev.preloading.tubereplacer
+Homepage: https://github.com/memeguyonyt/TubeReplacerPlus
+Icon: https://minhtridotnet.github.io/repo/icons/dev.memeguyonyt.tubereplacerplus.png
+Architecture: iphoneos-arm
+Version: 2.0.674
+Installed-Size: 8284
+Filename: debs/dev.memeguyonyt.tubereplacerplus_2.0.674_iphoneos-arm.deb
+Size: 2151598
+Depiction: https://minhtridotnet.github.io/repo/depictions/?p=dev.memeguyonyt.tubereplacerplus
+MD5sum: 98e525a5abac59cb31b5bba00a07bcf1
+SHA1: 0d0ad49a25010f93cd91f2fa3ce3314d1fb70f2d
+SHA256: c1b96d8b04e6966e3a316fb2088935227487a84d78748796138d0b72e3ab348b
+

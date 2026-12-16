@@ -1,0 +1,5 @@
+/Packages text eol=lf
+/Release text eol=lf
+/Packages.bz2 binary
+/Packages.gz binary
+/debs/*.deb binary

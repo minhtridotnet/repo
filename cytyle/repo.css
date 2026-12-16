@@ -1,0 +1,28 @@
+body {
+    max-width: 100%;
+}
+
+panel > fieldset {
+    min-width: 0;
+    min-inline-size: 0;
+    word-wrap: break-word;
+}
+
+fieldset > a[href]:active {
+    background-color: #0374e2;
+    color: #fff;
+}
+
+fieldset > div.package-copy > p {
+    text-align: left;
+    white-space: pre-line;
+}
+
+.package-copy ul {
+    padding-left: 1em;
+    list-style-position: outside;
+}
+
+.package-copy li + li {
+    margin-top: 0.4em;
+}
