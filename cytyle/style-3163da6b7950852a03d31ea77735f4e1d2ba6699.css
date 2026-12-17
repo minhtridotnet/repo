@@ -11,7 +11,7 @@
     --cy-muted: #aab;
     --cy-section-label: #4d4d70;
     --cy-detail: #193250;
-    --cy-label-shadow: rgba(255, 255, 255, 0.75) 1px 1px 0;
+    --cy-label-shadow: rgba(255, 255, 255, 0.75) 0 1px 0;
     --cy-link: blue;
     --cy-muted-link: #586c90;
     --cy-pressed: #0374e2;
@@ -251,7 +251,7 @@ panel > label {
     padding-left: 11px;
     color: #4d4d70;
     color: var(--cy-section-label);
-    text-shadow: rgba(255,255,255,0.75) 1px 1px 0;
+    text-shadow: rgba(255,255,255,0.75) 0 1px 0;
     text-shadow: var(--cy-label-shadow);
     font-weight: bold;
 }

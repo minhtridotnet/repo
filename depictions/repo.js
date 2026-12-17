@@ -164,7 +164,7 @@
             range.push(exclusive ? "earlier than iOS " + max : "up to iOS " + max);
         }
         block = copyBlock();
-        block.appendChild(element("p", "Firmware range: " + range.join(", ") + "."));
+        block.appendChild(element("p", range.join(", ") + "."));
 
         if (/\b(?:iPhone|iPad|iPod)\b/i.test(agent)) {
             device = /\b(?:CPU (?:iPhone )?OS|iPhone OS) (\d+(?:[_.]\d+)*)\b/i.exec(agent);
@@ -175,11 +175,11 @@
             meetsRequirement = (!min || compareVersions(version, min) >= 0) &&
                 (!max || (exclusive ? upperDifference < 0 : upperDifference <= 0));
             if (meetsRequirement) {
-                message = "Meets the firmware requirement.";
+                message = "Your iOS version is compatible!";
             } else if (textOf(firmware, "otherVersions") === "unsupported") {
-                message = "Outside the supported firmware range.";
+                message = "Your iOS version is not compatible.";
             } else {
-                message = "Firmware support is unconfirmed.";
+                message = "Unable to identify your iOS version.";
             }
             block.appendChild(element("p", "Detected iOS " + version + ". " + message));
         }
