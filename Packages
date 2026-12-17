@@ -1,6 +1,6 @@
 Package: dev.memeguyonyt.tubereplacerplus
 Name: TubeReplacer+
-Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
 Maintainer: Preloading <me@preloading.dev>
 Author: memeguyonyt
 Section: Tweaks
@@ -22,7 +22,7 @@ SHA256: d5a879f4ab8c42092f445d89e231d48c5619d1c2b8c85d5b74ecbd056cca2344
 
 Package: dev.memeguyonyt.tubereplacerplus
 Name: TubeReplacer+
-Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
 Maintainer: Preloading <me@preloading.dev>
 Author: memeguyonyt
 Section: Tweaks
@@ -44,7 +44,7 @@ SHA256: 2f420eb5334a8bfb9689af020633431007a86bcc8899b7a46ff915f81e7285f8
 
 Package: dev.memeguyonyt.tubereplacerplus
 Name: TubeReplacer+
-Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
 Maintainer: Preloading <me@preloading.dev>
 Author: memeguyonyt
 Section: Tweaks
@@ -66,7 +66,7 @@ SHA256: beb56ed99ff6b8f04b88c8307be5c5ad5953ebcabbcf850fbcf796cb9d4415ff
 
 Package: dev.memeguyonyt.tubereplacerplus
 Name: TubeReplacer+
-Description: a tubereplacer mod with classic yt and v2.1.0 to v19 support
+Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
 Maintainer: Preloading <me@preloading.dev>
 Author: memeguyonyt
 Section: Tweaks
@@ -85,4 +85,26 @@ Depiction: https://minhtridotnet.github.io/repo/depictions/?p=dev.memeguyonyt.tu
 MD5sum: 98e525a5abac59cb31b5bba00a07bcf1
 SHA1: 0d0ad49a25010f93cd91f2fa3ce3314d1fb70f2d
 SHA256: c1b96d8b04e6966e3a316fb2088935227487a84d78748796138d0b72e3ab348b
+
+Package: dev.memeguyonyt.tubereplacerplus
+Name: TubeReplacer+
+Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
+Maintainer: Preloading <me@preloading.dev>
+Author: memeguyonyt
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 4.3), firmware (<< 15.0)
+Conflicts: bag.xml.tuberepair, dev.preloading.tubereplacer
+Replaces: dev.preloading.tubereplacer
+Provides: dev.preloading.tubereplacer
+Homepage: https://github.com/memeguyonyt/TubeReplacerPlus
+Icon: https://minhtridotnet.github.io/repo/icons/dev.memeguyonyt.tubereplacerplus.png
+Architecture: iphoneos-arm
+Version: 2.0.731
+Installed-Size: 8608
+Filename: debs/dev.memeguyonyt.tubereplacerplus_2.0.731_iphoneos-arm.deb
+Size: 2257730
+Depiction: https://minhtridotnet.github.io/repo/depictions/?p=dev.memeguyonyt.tubereplacerplus
+MD5sum: 1ccd90f935128651ff635b7a1d36dfeb
+SHA1: 9bf6be21b31bc766666b5f95d63b3e09374acf1b
+SHA256: 5425250b3fb1c9a7f594f2a8443a212024e5f8acaecf3b74963629a16d824b05
 

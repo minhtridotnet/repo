@@ -1,36 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
   <changes>
+    <version>2.0.731</version>
+    <change>v15+ improvements (v15+ more accurate library, playlists, shorts in videos tab, etc, v15 shorts icon for v15.3x)</change>
+    <change>fixed shorts on v15+, shorts share button fix on v15 and fixed icon on v16</change>
+    <change>v13 and v14 stories that are actually shorts, enable/disable in settings</change>
+    <change>hopefully another fix for classic yt</change>
+    <change>v12 three dots menu dropdown in ipad positioning hopefully fixed</change>
+    <change>search filter button on v15 and v16 fixed (blue before, now white)</change>
+    <change>v16 accurate three dots menu dropdown</change>
+    <change>ashens app support</change>
+    <change>v11 ipad landscape watch page layout</change>
+    <change>v10 watch later fix</change>
+    <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/v2.0.731</url>
+  </changes>
+  <changes>
     <version>2.0.674</version>
-    <change>Attempts to fix classic YouTube sign-in on iPad and playback in classic and third-party clients.</change>
-    <change>Adds guide icons in 2.3.1 and restores uploads, playlists, and favorites in 2.6.0–2.16.</change>
-    <change>Updates caption styling and adds a 2015-style tab layout option for 10.45. Updates overflow menus in 11+, the account panel in 12, and the gear menu in 12+.</change>
-    <change>Fixes AirPlay icon styling through 15. Updates autoplay controls, the Create button, and Shorts cards in 15.</change>
-    <change>Restores iPad thumbnails in 13+, iPad Home and Trending in 15–16, and community posts in 16.</change>
-    <change>Updates Your Videos, channel descriptions, search filters, and bell icons in 17–19. Restores stacked Mix cards in 17+ and fixes pill-button layouts in 17.33+.</change>
+    <change>hopefully fix for ipad classic yt login</change>
+    <change>v2.3.1 guide has icons now</change>
+    <change>v2.6.0 to v2.16 uploads, playlists and favorites work</change>
+    <change>captions have a square box</change>
+    <change>in settings, theres a 2015 tabbed layout mode for yt v10.45</change>
+    <change>v11+ three dots menu</change>
+    <change>v12 account panel is more accurate</change>
+    <change>airplay icon fixed on v15 and older</change>
+    <change>no up next autoplay switch on v15+</change>
+    <change>create button on v15</change>
+    <change>square shorts cards on v15</change>
+    <change>ipad home and trending on v15 and v16</change>
+    <change>working community posts on v16</change>
+    <change>dropdown menu when clicking on the gear in v12+</change>
+    <change>your videos page, description under channel info, search filters and outlines bells on v17 to v19</change>
+    <change>pill button layouts fix on v17.33+</change>
+    <change>mix cards on v17+ show the stacked cards</change>
+    <change>hopefully a fix for third party youtube clients video playback and classic yt</change>
+    <change>ipad video thumbnails on v13+</change>
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/v2.0.674</url>
   </changes>
   <changes>
     <version>2.0.596</version>
-    <change>Restores video playback in 2.0.0. Fixes playback and banner cropping in 2.1.0–2.2.0, captions in 1.x–2.2.0, and attempts a playback fix for 2.3.1–13.</change>
-    <change>Makes overflow buttons easier to tap. Restores download and subscription controls in 12+ and adds a heading near the comment filter.</change>
-    <change>Restores the channel Home tab and iPad subscriptions view in 13. Adjusts the watch page in 15+.</change>
-    <change>Updates Your Videos and the watch-page Save icon in 16+ and restores Shorts in search. Corrects 1080p selection.</change>
-    <change>For YouTube Music, upstream suggests signing in on 1.3 before updating to 1.10.</change>
+    <change>yt music may not work here, signin from v1.3 and update to v1.10</change>
+    <change>v2.0.0 works with videos</change>
+    <change>v2.1.0 and v2.2.0 playback fixes, and channel banners are cropped instead of stretched</change>
+    <change>easier to tap the three dots button</change>
+    <change>captions fix for 1.x to v2.2.0</change>
+    <change>hopefully playback fix for v2.3.1 to v13</change>
+    <change>v12+ should have the download button back</change>
+    <change>subscription bell on v12+</change>
+    <change>channel home tab on v13 exists</change>
+    <change>ipad subscription page for v13</change>
+    <change>comments header next to the comments filter on v12+</change>
+    <change>hopefully more accurate v15+ watch page</change>
+    <change>v16+ has accurate "your videos" page, and the save icon on watch page, shorts shown up on search</change>
+    <change>TRUE 1080p, seems to have gave 720p before</change>
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/2.0.596</url>
   </changes>
   <changes>
     <version>2.0.557</version>
-    <change>Introduces a new classic YouTube sign-in method. Restores banners and activity in 2.0.0–2.3.1 and fixes 64-bit issues in 10.28.</change>
-    <change>Updates subscriptions and the library in 13, fixes captions, and attempts to restore autoplay. Adjusts the Explore icon and Home feed spacing in 14.</change>
-    <change>Updates notification icons and the comments panel in 15–19. Fixes the Play button in 15–16 and adjusts the iPad/watch layouts and Create button in 16.</change>
+    <change>classic yt new login method</change>
+    <change>v2.0.0 to v2.3.1 should load banners and activity</change>
+    <change>v10.28 64 bit fixes</change>
+    <change>v13 subscriptions and library page are more accurate, fixed captions and hopefully fixed autoplay</change>
+    <change>v14 explore icon, more space on the homefeed</change>
+    <change>v15 to v19 notification bell icon, and comments panel</change>
+    <change>v15 to v16 play button fix</change>
+    <change>hopefully v16 has a better ipad and watch layout, and the create button</change>
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/2.0.557</url>
   </changes>
   <changes>
     <version>2.0.505</version>
-    <change>Stops submitting crash reports to Preloading’s server and changes the bundle identifier.</change>
-    <change>Adds HD playback for YouTube 1.x and YouTube Kids, fixes video information, and attempts to support iOS 4.3.</change>
-    <change>Restores channel colors in 13 and sorting in 12–17.32.</change>
+    <change>no longer sends crashreports to preloadings server, changed bundle id</change>
+    <change>yt 1.x.x hd support and fixes some issues with the video info</change>
+    <change>ios 4.3 support (hopefully)</change>
+    <change>yt kids hd support</change>
+    <change>bring back v13 channel colors</change>
+    <change>sort by on v12 to v17.32</change>
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/release</url>
   </changes>
 </changelog>

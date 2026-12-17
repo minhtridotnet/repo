@@ -2,7 +2,7 @@
 <package>
   <id>dev.memeguyonyt.tubereplacerplus</id>
   <name>TubeReplacer+</name>
-  <version>2.0.674</version>
+  <version>2.0.731</version>
   <compatibility>
     <firmware>
       <miniOS>4.3</miniOS>
@@ -19,7 +19,7 @@
     <detail name="Maintainer">Preloading &lt;me@preloading.dev&gt;</detail>
     <detail name="Section">Tweaks</detail>
     <detail name="Architecture">iphoneos-arm</detail>
-    <detail name="Installed Size">8284 KiB</detail>
+    <detail name="Installed Size">8608 KiB</detail>
     <detail name="Depends">mobilesubstrate (&gt;= 0.9.5000), preferenceloader, firmware (&gt;= 4.3), firmware (&lt;&lt; 15.0)</detail>
     <detail name="Conflicts">bag.xml.tuberepair, dev.preloading.tubereplacer</detail>
     <detail name="Replaces">dev.preloading.tubereplacer</detail>
