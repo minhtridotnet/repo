@@ -10,7 +10,21 @@ panel > fieldset {
 
 fieldset > a[href]:active {
     background-color: #0374e2;
+    background-color: var(--cy-pressed);
     color: #fff;
+    color: var(--cy-on-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+    fieldset > a[href]:active > div > div {
+        background-image: var(--cy-pressed-chevron);
+    }
+}
+
+@media (prefers-color-scheme: dark) and (-webkit-min-device-pixel-ratio: 2) {
+    fieldset > a[href]:active > div > div {
+        background-image: var(--cy-pressed-chevron-2x);
+    }
 }
 
 fieldset > div.package-copy > p {

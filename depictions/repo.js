@@ -118,6 +118,74 @@
         return block;
     }
 
+    function compareVersions(left, right) {
+        var a = left.split(".");
+        var b = right.split(".");
+        var i;
+        var difference;
+        for (i = 0; i < Math.max(a.length, b.length); i += 1) {
+            difference = Number(a[i] || 0) - Number(b[i] || 0);
+            if (difference) {
+                return difference;
+            }
+        }
+        return 0;
+    }
+
+    function showFirmware(container, info) {
+        var compatibility = info.getElementsByTagName("compatibility")[0];
+        var firmware = compatibility && compatibility.getElementsByTagName("firmware")[0];
+        var versionPattern = /^\d+(?:\.\d+)*$/;
+        var min;
+        var max;
+        var exclusive;
+        var range = [];
+        var agent = window.navigator.userAgent;
+        var device;
+        var version;
+        var upperDifference;
+        var meetsRequirement;
+        var message;
+        var block;
+        if (!firmware) {
+            return;
+        }
+
+        min = textOf(firmware, "miniOS");
+        max = textOf(firmware, "maxiOS");
+        if ((!min && !max) || (min && !versionPattern.test(min)) || (max && !versionPattern.test(max))) {
+            return;
+        }
+        exclusive = max && firmware.getElementsByTagName("maxiOS")[0].getAttribute("exclusive") === "true";
+        if (min) {
+            range.push("iOS " + min + " or later");
+        }
+        if (max) {
+            range.push(exclusive ? "earlier than iOS " + max : "up to iOS " + max);
+        }
+        block = copyBlock();
+        block.appendChild(element("p", "Firmware range: " + range.join(", ") + "."));
+
+        if (/\b(?:iPhone|iPad|iPod)\b/i.test(agent)) {
+            device = /\b(?:CPU (?:iPhone )?OS|iPhone OS) (\d+(?:[_.]\d+)*)\b/i.exec(agent);
+        }
+        if (device) {
+            version = device[1].replace(/_/g, ".");
+            upperDifference = max ? compareVersions(version, max) : 0;
+            meetsRequirement = (!min || compareVersions(version, min) >= 0) &&
+                (!max || (exclusive ? upperDifference < 0 : upperDifference <= 0));
+            if (meetsRequirement) {
+                message = "Meets the firmware requirement.";
+            } else if (textOf(firmware, "otherVersions") === "unsupported") {
+                message = "Outside the supported firmware range.";
+            } else {
+                message = "Firmware support is unconfirmed.";
+            }
+            block.appendChild(element("p", "Detected iOS " + version + ". " + message));
+        }
+        section(container, "Firmware Compatibility").appendChild(block);
+    }
+
     function showPackage(container, info, id) {
         var name = textOf(info, "name");
         var version = textOf(info, "version");
@@ -140,6 +208,8 @@
             section(container, "Description").appendChild(block);
         }
 
+        showFirmware(container, info);
+
         group = section(container, "Package Details");
         block = copyBlock();
         block.appendChild(element("p", "Package: " + id));
@@ -155,10 +225,11 @@
                 group.appendChild(row(textOf(links[i], "name"), href));
             }
         }
+        group.appendChild(row("Changelog", "changelog.html?p=" + encodeURIComponent(id)));
     }
 
     function showChangelog(container, changelog) {
-        var versions = changelog ? changelog.getElementsByTagName("changes") : [];
+        var versions = changelog.getElementsByTagName("changes");
         var i;
         var j;
         var changes;
@@ -166,15 +237,13 @@
         var block;
         var list;
         var href;
-        if (!changelog) {
+        if (!versions.length) {
             block = copyBlock();
-            block.appendChild(element("p", "Could not load the changelog."));
+            block.appendChild(element("p", "No changelog entries."));
             section(container, "Changelog").appendChild(block);
             return;
         }
-        if (versions.length) {
-            container.appendChild(element("label", "Changelog"));
-        }
+        container.appendChild(element("label", "Changelog"));
         for (i = 0; i < versions.length; i += 1) {
             group = section(container, textOf(versions[i], "version"));
             changes = versions[i].getElementsByTagName("change");
@@ -194,37 +263,44 @@
         }
     }
 
-    function loadDepiction(status) {
+    function loadDepiction(status, isChangelog) {
         var id = queryPackageId();
         var panel = status.parentNode;
         var footer = document.getElementById("repo-link");
+        var filename = isChangelog ? "changelog.xml" : "info.xml";
+        var rootTag = isChangelog ? "changelog" : "package";
         var folder;
         if (!validPackageId(id)) {
             status.firstChild.textContent = id ? "Invalid package ID." : "No package selected.";
             return;
         }
         folder = encodeURIComponent(id) + "/";
-        loadXML(folder + "info.xml", "package", function (info) {
+        if (isChangelog) {
+            footer.insertBefore(row("Package Details", "./?p=" + encodeURIComponent(id)), footer.firstChild);
+        }
+        loadXML(folder + filename, rootTag, function (xml) {
             var content = document.createDocumentFragment();
-            if (!info || textOf(info, "id") !== id) {
-                status.firstChild.textContent = "Could not find this package.";
+            if (!xml || (!isChangelog && (textOf(xml, "id") !== id || !textOf(xml, "name") || !textOf(xml, "version")))) {
+                status.firstChild.textContent = isChangelog ? "Could not load the changelog." : "Could not find this package.";
                 return;
             }
-            showPackage(content, info, id);
+            if (isChangelog) {
+                showChangelog(content, xml);
+            } else {
+                showPackage(content, xml, id);
+            }
             panel.insertBefore(content, footer);
             panel.removeChild(status);
-            loadXML(folder + "changelog.xml", "changelog", function (changelog) {
-                var history = document.createDocumentFragment();
-                showChangelog(history, changelog);
-                panel.insertBefore(history, footer);
-            });
         });
     }
 
     var packages = document.getElementById("packages");
+    var changelogStatus = document.getElementById("changelog-status");
     if (packages) {
         loadCatalog(packages);
+    } else if (changelogStatus) {
+        loadDepiction(changelogStatus, true);
     } else {
-        loadDepiction(document.getElementById("depiction-status"));
+        loadDepiction(document.getElementById("depiction-status"), false);
     }
 }());

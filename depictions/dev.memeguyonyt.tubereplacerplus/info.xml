@@ -3,6 +3,13 @@
   <id>dev.memeguyonyt.tubereplacerplus</id>
   <name>TubeReplacer+</name>
   <version>2.0.674</version>
+  <compatibility>
+    <firmware>
+      <miniOS>4.3</miniOS>
+      <maxiOS exclusive="true">15.0</maxiOS>
+      <otherVersions>unsupported</otherVersions>
+    </firmware>
+  </compatibility>
   <descriptionlist>
     <description>TubeReplacer+ builds on Preloading’s TubeReplacer to restore YouTube sign-in and playback. It supports the classic YouTube app and YouTube versions 2.1.0 through 19.x, including HD playback on supported clients.</description>
     <description>The upstream project targets iOS 5–14. Feature availability varies by YouTube version. Package icon by aidenlovesstuff.</description>

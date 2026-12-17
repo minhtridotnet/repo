@@ -167,7 +167,7 @@ def depiction_catalog(package_ids):
     return ET.tostring(repo, encoding="utf-8", xml_declaration=True) + b"\n"
 
 
-def release_file(indexes):
+def release_file():
     lines = [
         f"Origin: {REPO_NAME}",
         f"Label: {REPO_NAME}",
@@ -178,12 +178,6 @@ def release_file(indexes):
         "Components: main",
         f"Description: {REPO_NAME}",
     ]
-    for (field, algorithm) in CHECKSUMS:
-        lines.append("MD5Sum:" if field == "MD5sum" else field + ":")
-        lines.extend(
-            f" {digest(data, algorithm)} {len(data):>8} {name}"
-            for name, data in indexes.items()
-        )
     return ("\n".join(lines) + "\n").encode("utf-8")
 
 
@@ -218,7 +212,7 @@ def build(debs, before):
         "Packages.bz2": bz2.compress(packages),
         "Packages.gz": gzip.compress(packages, mtime=0),
     }
-    outputs = {**indexes, "repo.xml": catalog, "Release": release_file(indexes)}
+    outputs = {**indexes, "repo.xml": catalog, "Release": release_file()}
     if snapshot(input_files()) != before:
         raise ValueError("repository inputs changed during the build")
 

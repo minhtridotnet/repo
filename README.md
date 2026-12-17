@@ -6,7 +6,7 @@ Add <https://minhtridotnet.github.io/repo/> under **Sources** in Cydia. The [Sam
 
 ## Some info
 
-This repo used Reposi3's underlying XML and JS parsing system, while using Saurik's legacy iOS 6 "Cytyle" stylesheet.
+The site uses Reposi3’s XML depiction structure and Saurik’s classic iOS 6 cytyle stylesheet, with automatic dark mode on browsers that expose a dark preference.
 
 Currently, only Memeguyonyt's TubeReplacerPlus tweak is available (in 4 versions). I'll add more soon.
 
