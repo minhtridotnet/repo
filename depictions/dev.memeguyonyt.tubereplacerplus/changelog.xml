@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <changelog>
   <changes>
-    <version>2.0.731</version>
+    <version>2.0.731 (17/12/2026)</version>
     <change>v15+ improvements (v15+ more accurate library, playlists, shorts in videos tab, etc, v15 shorts icon for v15.3x)</change>
     <change>fixed shorts on v15+, shorts share button fix on v15 and fixed icon on v16</change>
     <change>v13 and v14 stories that are actually shorts, enable/disable in settings</change>
@@ -15,7 +15,7 @@
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/v2.0.731</url>
   </changes>
   <changes>
-    <version>2.0.674</version>
+    <version>2.0.674 (14/12/2026)</version>
     <change>hopefully fix for ipad classic yt login</change>
     <change>v2.3.1 guide has icons now</change>
     <change>v2.6.0 to v2.16 uploads, playlists and favorites work</change>
@@ -38,7 +38,7 @@
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/v2.0.674</url>
   </changes>
   <changes>
-    <version>2.0.596</version>
+    <version>2.0.596 (12/12/2026)</version>
     <change>yt music may not work here, signin from v1.3 and update to v1.10</change>
     <change>v2.0.0 works with videos</change>
     <change>v2.1.0 and v2.2.0 playback fixes, and channel banners are cropped instead of stretched</change>
@@ -56,7 +56,7 @@
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/2.0.596</url>
   </changes>
   <changes>
-    <version>2.0.557</version>
+    <version>2.0.557 (11/12/2026)</version>
     <change>classic yt new login method</change>
     <change>v2.0.0 to v2.3.1 should load banners and activity</change>
     <change>v10.28 64 bit fixes</change>
@@ -68,7 +68,7 @@
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/2.0.557</url>
   </changes>
   <changes>
-    <version>2.0.505</version>
+    <version>2.0.505 (06/12/2026)</version>
     <change>no longer sends crashreports to preloadings server, changed bundle id</change>
     <change>yt 1.x.x hd support and fixes some issues with the video info</change>
     <change>ios 4.3 support (hopefully)</change>
@@ -76,5 +76,70 @@
     <change>bring back v13 channel colors</change>
     <change>sort by on v12 to v17.32</change>
     <url>https://github.com/memeguyonyt/TubeReplacerPlus/releases/tag/release</url>
+  </changes>
+  <changes>
+    <version>2.0.486 (04-06/12/2026)</version>
+    <change>the original changelog for this version is now lost media</change>
+    <change>for versions below 2.0.505, changelogs will be from Reddit</change>
+  </changes>
+  <changes>
+    <version>2.0.432 (04/12/2026)</version>
+    <change>tubereplacer+ branding (thanks aiden)</change>
+    <change>v18 and v19 support (or v14 to v19 support iirc)</change>
+    <change>shorts on v15.30+</change>
+    <change>hd (only less than a minute videos will be hd though, if you get playback error, tap to retry, v10.07 might not work with hd so use 360p)</change>
+    <change>v2.7.x to v2.16 search fix</change>
+    <change>v10.07 videos crashing fix</change>
+    <url>https://www.reddit.com/r/LegacyJailbreak/comments/1ych4nz/</url>
+  </changes>
+  <changes>
+    <version>unknown (29/11/2026)</version>
+    <change>fixes the issue where logging out didnt really log you out</change>
+    <change>added yt music (v1.10) and gaming (v1.0.14) as a proof of concept</change>
+    <change>yt kids support (v1.05.31) and some accuracy fixes on v11</change>
+    <change>added commenting in v10 and fixed the green icon thing on v10 comments</change>
+    <change>added lives on v11 to v13, and added studio (v1.3.0, v1.6.70) support</change>
+    <url>https://www.reddit.com/r/LegacyJailbreak/comments/1y7ykto/</url>
+  </changes>
+  <changes>
+    <version>unknown (27/11/2026)</version>
+    <change>fixes v10.11 crashing on ios 6</change>
+    <url>https://www.reddit.com/r/LegacyJailbreak/comments/1y6d2ow/</url>
+  </changes>
+  <changes>
+    <version>unknown (27/11/2026)</version>
+    <change>gives v10.28 support and v10.11/v10.28 a more accurate what to watch and guide</change>
+    <change>gives v11 its 4 top buttons and the bigger card video layout</change>
+    <change>gives v12 the ipad ui and the pfp at the top right and notifications</change>
+    <change>v13 with activity tab and the pfp at the top right</change>
+    <url>https://www.reddit.com/r/LegacyJailbreak/comments/1y68xu7/</url>
+  </changes>
+  <changes>
+    <version>unknown (26/11/2026)</version>
+    <change>more accurate v11 and v12 and more</change>
+    <change>fixes v10 on ios 6 too because it crashed when loading a video</change>
+    <url>https://www.reddit.com/r/LegacyJailbreak/comments/1y5i973/</url>
+  </changes>
+  <changes>
+    <version>2.0.118 (26/11/2026)</version>
+    <change>fixes classic youtube i believe, youtube v11 to v13 improvements</change>
+    <change>v2.3.1 channels</change>
+    <change>v10 improvements aswell</change>
+    <change>v2.9.3 and v2.3.1 and v10 comments and captions</change>
+    <url>https://www.reddit.com/r/LegacyJailbreak/comments/1y5cmi3/</url>
+  </changes>
+  <changes>
+    <version>2.0.73 (25/11/2026)</version>
+    <change>yt v11 to v13 support with comments</change>
+    <change>some bug fixes</change>
+    <change>tested vers for v11 to v13 is v11.19.7, v12.11.6, and v13.37.8</change>
+    <url>https://www.reddit.com/r/LegacyJailbreak/comments/1y53jhw/</url>
+  </changes>
+  <changes>
+    <version>2.0.37 (25/11/2026)</version>
+    <change>first version</change>
+    <change>a mod of tubereplacer with v2.1.0+ support and classic youtube with signin</change>
+    <change>innertube support (tested on v2.3.1, v2.9.3, and v10.11)</change>
+    <url>https://www.reddit.com/r/oldyoutubelayout/comments/1y4rmvk/</url>
   </changes>
 </changelog>
