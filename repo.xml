@@ -2,6 +2,11 @@
 <repo>
   <packages>
     <package>
+      <id>com.epic994.monofilter</id>
+      <name>MonoFilter</name>
+	  <icon>icons/com.epic994.monofilter.png</icon>
+    </package>
+    <package>
       <id>dev.memeguyonyt.tubereplacerplus</id>
       <name>TubeReplacer+</name>
       <icon>icons/dev.memeguyonyt.tubereplacerplus.png</icon>

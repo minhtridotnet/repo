@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <id>com.epic994.monofilter</id>
+  <name>MonoFilter</name>
+  <version>0.0.1</version>
+  <descriptionlist>
+    <description>MonoFilter brings a system-wide monochrome (grayscale) color filter to iOS 5 devices, recreating the Accessibility feature Apple didn't introduce until iOS 8. Under the hood, it injects into UIKit via MobileSubstrate and attaches QuartzCore's private colorSaturate CAFilter (with inputAmount set to 0.0) directly to the root CALayer of every UIWindow—including SpringBoard, apps, the App Switcher, and system overlays—so color is stripped cleanly at the compositor level. It also includes a PreferenceLoader toggle in Settings → MonoFilter powered by Darwin notifications, letting you switch instantly between full color and grayscale with no respring required.</description>
+  </descriptionlist>
+  <details>
+    <detail name="Author">epic994</detail>
+    <detail name="Maintainer">epic994</detail>
+    <detail name="Section">Tweaks</detail>
+    <detail name="Architecture">iphoneos-arm</detail>
+    <detail name="Depends">mobilesubstrate, preferenceloader</detail>
+  </details>
+  <links>
+    <link>
+      <name>MonoFilter source on GitHub</name>
+      <url>https://github.com/Qrty132/MonoFilter</url>
+    </link>
+  </links>
+</package>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<changelog>
+  <changes>
+    <version>0.0.1 (19/12/2026)</version>
+    <change>Initial release of MonoFilter for jailbroken iOS 5 and iOS 6 devices (armv7).</change>
+    <change>System-wide monochrome (grayscale) filter using QuartzCore CAFilter</change>
+    <change>Live Settings toggle and intensity slider (no respring required)</change>
+    <change>Custom PreferenceLoader and Cydia package icon</change>
+    <change>Optimized for legacy A4/A5 hardware (skips non-content windows and frees offscreen buffers when windows hide)</change>
+    <url>https://github.com/Qrty132/MonoFilter/releases/tag/0.0.1</url>
+  </changes>
+</changelog>

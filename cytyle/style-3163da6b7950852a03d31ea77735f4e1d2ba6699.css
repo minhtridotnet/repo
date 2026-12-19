@@ -261,6 +261,8 @@ panel > footer {
     margin: 9px;
     color: #4d4d70;
     color: var(--cy-section-label);
+	text-shadow: rgba(255,255,255,0.75) 0 1px 0;
+    text-shadow: var(--cy-label-shadow);
     font-size: 12px;
     text-align: center;
 }
@@ -875,4 +877,10 @@ fieldset > a > div > div > label:first-child,
 fieldset > a > div > div > label.lower,
 fieldset > a > div > div > label.url {
     left: -0.0625em;
+}
+
+fieldset > a[href] > div > div > label:first-child,
+fieldset > a[href] > div > div > label.lower,
+fieldset > a[href] > div > div > label.url {
+  cursor: pointer;
 }

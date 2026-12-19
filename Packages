@@ -1,3 +1,21 @@
+Package: com.epic994.monofilter
+Name: MonoFilter
+Description: MonoFilter brings a system-wide monochrome (grayscale) color filter to iOS 5 devices, recreating the Accessibility feature Apple didn't introduce until iOS 8. Under the hood, it injects into UIKit via MobileSubstrate and attaches QuartzCore's private colorSaturate CAFilter (with inputAmount set to 0.0) directly to the root CALayer of every UIWindow—including SpringBoard, apps, the App Switcher, and system overlays—so color is stripped cleanly at the compositor level. It also includes a PreferenceLoader toggle in Settings → MonoFilter powered by Darwin notifications, letting you switch instantly between full color and grayscale with no respring required.
+Maintainer: epic994
+Author: epic994
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://minhtridotnet.github.io/repo/icons/com.epic994.monofilter.png
+Architecture: iphoneos-arm
+Version: 0.0.1
+Installed-Size: 100
+Filename: debs/com.epic994.monofilter_0.0.1_iphoneos-arm.deb
+Size: 17608
+Depiction: https://minhtridotnet.github.io/repo/depictions/?p=com.epic994.monofilter
+MD5sum: b12ab3e4aa0d9d2256a7f76d1b56a188
+SHA1: b2fdf9bb7f998e53ff90f356ad45ffa6255af631
+SHA256: 817fdb492f35bbf95aac7060e4622ca9d6e9d8f74766dd77927c8b9dd08cac43
+
 Package: dev.memeguyonyt.tubereplacerplus
 Name: TubeReplacer+
 Description: A fix for YouTube with sign-in. Icon by aidenlovesstuff, original author is preloading
